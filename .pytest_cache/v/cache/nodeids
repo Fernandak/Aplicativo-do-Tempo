@@ -1,0 +1,7 @@
+[
+  "tests/test_api.py::test_city_not_found",
+  "tests/test_api.py::test_describe_unknown_code",
+  "tests/test_api.py::test_health",
+  "tests/test_api.py::test_search_cities",
+  "tests/test_api.py::test_weather_by_city"
+]
